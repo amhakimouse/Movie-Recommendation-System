@@ -2,7 +2,7 @@ import { useState } from 'react'
 import './App.css'
 import SearchBar from './components/SearchBar'
 import MovieCard from './components/MovieCard'
-import { getRecommendations, MovieRecommendation } from './api'
+import { getRecommendations, type MovieRecommendation } from './api'
 
 function App() {
   const [recommendations, setRecommendations] = useState<MovieRecommendation[]>([]);

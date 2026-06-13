@@ -1,5 +1,5 @@
 import React from 'react';
-import { MovieRecommendation } from '../api';
+import type { MovieRecommendation } from '../api';
 
 interface Props {
   movie: MovieRecommendation;
